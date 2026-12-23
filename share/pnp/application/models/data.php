@@ -1023,7 +1023,7 @@ class Data_Model extends System_Model
     /*
     * build xport command, optionally export specific label and type only
     */
-    public function buildXport($host,$service,$label,$type){
+    public function buildXport($host,$service,$label=null,$type=null){
         // FIXME add max rows to config
         $this->XPORT = " -m 2000";
         $this->XPORT .= $this->buildViewCmd(FALSE, $this->TIMERANGE['start'], $this->TIMERANGE['end']);
